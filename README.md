@@ -3,7 +3,10 @@
 > Analyzing **10,000 user sessions** across 4 funnel stages to identify drop-off points and optimize conversion rates.
 
 ---
+🔗 [View Live Report](https://docs.google.com/spreadsheets/d/e/2PACX-1vTugZI-NkgTs78Dg6pejMUn_UH5N1HZrel0MyRvG21speGa6z-GRjepvVKrWVQpqw/pubhtml)
 
+![Funnel Chart](funnel_chart.png)
+---
 ## 📋 Project Overview
 
 This project analyzes a complete user journey funnel — from first Visit through Signup, Add to Cart, and Purchase — breaking down performance by device, traffic source, and geography to surface high-impact optimization opportunities.
