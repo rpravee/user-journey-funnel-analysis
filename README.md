@@ -125,6 +125,7 @@ The raw data (`funnel_data` sheet) contains **10,000 user records** with the fol
 │   ├── Location Analysis
 │   ├── Fix Recommendation
 │   └── Summary
+├── funnel_chart.png         # Funnel visualization
 └── README.md
 ```
 
